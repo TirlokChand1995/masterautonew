@@ -1,0 +1,66 @@
+{
+  "status": 1,
+  "items": [
+    {
+      "status": 1,
+      "id": "forged-components",
+      "name": "Forged Components",
+      "code": "",
+      "category": "forging",
+      "description": {
+        "status": 1,
+        "html": "<p>Induction hot-forged components for automotive and general engineering applications. Production feasibility depends on component geometry, material and required quantity.</p>"
+      },
+      "images": [
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 1",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%201"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 2",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%202"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 3",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%203"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 4",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%204"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 5",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%205"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 6",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%206"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 7",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%207"
+        },
+        {
+          "status": 1,
+          "alt": "Placeholder: Forged Components 8",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20Components%208"
+        }
+      ],
+      "specifications": [],
+      "features": [],
+      "order": 5,
+      "seo": {
+        "status": 1,
+        "title": "Forged Components Manufacturer in India | Master Auto Components",
+        "description": "Induction hot-forged components for automotive and general engineering applications. Production feasibility depends on component geometry, material and required quantity."
+      }
+    }
+  ]
+}

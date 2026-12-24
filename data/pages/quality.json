@@ -1,0 +1,95 @@
+{
+  "status": 1,
+  "path": "/quality",
+  "label": "Quality",
+  "seo": {
+    "status": 1,
+    "title": "Quality | MASTER AUTO COMPONENTS",
+    "description": "Our approach to quality combines customer specifications, manufacturing process controls and inspection before delivery."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Quality at every manufacturing stage",
+    "eyebrow": "Quality & inspection",
+    "copy": {
+      "status": 1,
+      "html": "<p>Our approach to quality combines customer specifications, manufacturing process controls and inspection before delivery.</p>"
+    },
+    "image": null,
+    "buttons": []
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "iso-9001-2015-quality-management",
+      "title": "Quality management & process control",
+      "copy": {
+        "status": 1,
+        "html": "<p>We focus on meeting customer drawings and agreed technical specifications. Our documented processes include order handling, manufacturing, inspection, warehousing and delivery.</p><p>The company profile contains an ISO 9001:2015 certificate issued on 5 September 2024 with an expiry date of 4 September 2025. Please contact us to confirm current certification status before relying on it.</p>"
+      },
+      "image": {
+        "status": 1,
+        "alt": "Placeholder: Quality management & process control",
+        "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Quality%20management%20%26%20process%20control"
+      },
+      "layout": "split"
+    },
+    {
+      "status": 1,
+      "id": "inspection-and-standard-room",
+      "title": "Inspection equipment & standard room",
+      "copy": {
+        "status": 1,
+        "html": "<p>Dimensional inspection and measuring equipment support component verification against agreed specifications.</p>"
+      },
+      "tone": "muted",
+      "items": [
+        {
+          "status": 1,
+          "title": "Vernier height gauge",
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Vernier height gauge",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Vernier%20height%20gauge"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Digital caliper",
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Digital caliper",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Digital%20caliper"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Micrometer",
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Micrometer",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Micrometer"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Vision measuring machine",
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Vision measuring machine",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Vision%20measuring%20machine"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Digital weighing scale",
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Digital weighing scale",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Digital%20weighing%20scale"
+          }
+        }
+      ]
+    }
+  ]
+}

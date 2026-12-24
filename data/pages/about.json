@@ -1,0 +1,76 @@
+{
+  "status": 1,
+  "path": "/about",
+  "label": "About Us",
+  "seo": {
+    "status": 1,
+    "title": "About Us | MASTER AUTO COMPONENTS",
+    "description": "Master Auto Components is a Faridabad-based manufacturer of precision-machined, turned and sheet metal components, established in April 2007."
+  },
+  "hero": {
+    "status": 1,
+    "title": "An Indian engineering company built on precision",
+    "eyebrow": "About Master Auto Components",
+    "copy": {
+      "status": 1,
+      "html": "<p>Master Auto Components is a Faridabad-based manufacturer of precision-machined, turned and sheet metal components, established in April 2007.</p>"
+    },
+    "image": {
+      "status": 1,
+      "alt": "Placeholder: An Indian engineering company built on precision",
+      "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=An%20Indian%20engineering%20company%20built%20on%20precision"
+    },
+    "buttons": []
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "history-and-operations",
+      "title": "Our company & manufacturing journey",
+      "copy": {
+        "status": 1,
+        "html": "<p>Master Auto Components began operations in April 2007 in Faridabad, Haryana. Our manufacturing scope includes CNC and VMC machining, turning and induction hot forging for automotive and general engineering applications.</p><p>We work with materials including mild steel, EN1A and EN3A, according to customer specifications. Associate facilities support powder coating, electroplating, hardening and tempering as required.</p>"
+      },
+      "image": {
+        "status": 1,
+        "alt": "Placeholder: Our company & manufacturing journey",
+        "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Our%20company%20%26%20manufacturing%20journey"
+      },
+      "layout": "split"
+    },
+    {
+      "status": 1,
+      "id": "our-vision",
+      "title": "Our vision",
+      "copy": {
+        "status": 1,
+        "html": "<p>To be a reliable Indian manufacturing partner by delivering technically sound and commercially practical solutions that meet agreed customer requirements.</p><p>We aim to continually improve our processes, technology, quality management and employee skills.</p>"
+      },
+      "tone": "muted"
+    },
+    {
+      "status": 1,
+      "id": "environmental-policy",
+      "title": "Environmental responsibility",
+      "copy": {
+        "status": 1,
+        "html": "<p>We aim to use resources responsibly, minimise waste, control emissions and comply with applicable environmental requirements in our manufacturing activities.</p>"
+      },
+      "image": {
+        "status": 1,
+        "alt": "Placeholder: Environmental responsibility",
+        "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Environmental%20responsibility"
+      },
+      "layout": "split"
+    },
+    {
+      "status": 1,
+      "id": "raw-material-suppliers",
+      "title": "Raw material suppliers",
+      "copy": {
+        "status": 1,
+        "html": "<ul><li>Omega Bright Steels Pvt. Ltd.</li><li>C. Lal Alloys Steels Pvt. Ltd.</li><li>Rajendra Industries Pvt. Ltd.</li><li>Urvashi Bright Steels</li><li>Apex Steel and Tubes</li></ul>"
+      }
+    }
+  ]
+}

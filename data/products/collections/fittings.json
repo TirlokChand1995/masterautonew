@@ -1,0 +1,83 @@
+{
+  "status": 1,
+  "items": [
+    {
+      "status": 1,
+      "id": "nipple-clamp-bush",
+      "name": "Nipple, Clamp & Bush",
+      "code": "",
+      "category": "fittings",
+      "description": {
+        "status": 1,
+        "html": "<p>Nipples, clamps and bushes for hydraulic and mechanical assemblies. Share your drawing and material specification to discuss manufacturing requirements.</p>"
+      },
+      "images": [
+        {
+          "status": 1,
+          "alt": "Placeholder: Nipple, Clamp & Bush 1",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Nipple%2C%20Clamp%20%26%20Bush%201"
+        }
+      ],
+      "specifications": [],
+      "features": [],
+      "order": 2,
+      "seo": {
+        "status": 1,
+        "title": "Nipple, Clamp & Bush Manufacturer in India | Master Auto Components",
+        "description": "Nipples, clamps and bushes for hydraulic and mechanical assemblies. Share your drawing and material specification to discuss manufacturing requirements."
+      }
+    },
+    {
+      "status": 1,
+      "id": "casing-cap",
+      "name": "Casing Cap",
+      "code": "",
+      "category": "fittings",
+      "description": {
+        "status": 1,
+        "html": "<p>Precision-machined casing caps for component assemblies. Dimensions, material and finish are confirmed against the customer drawing.</p>"
+      },
+      "images": [
+        {
+          "status": 1,
+          "alt": "Placeholder: Casing Cap 1",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Casing%20Cap%201"
+        }
+      ],
+      "specifications": [],
+      "features": [],
+      "order": 3,
+      "seo": {
+        "status": 1,
+        "title": "Casing Cap Manufacturer in India | Master Auto Components",
+        "description": "Precision-machined casing caps for component assemblies. Dimensions, material and finish are confirmed against the customer drawing."
+      }
+    },
+    {
+      "status": 1,
+      "id": "hydraulic-cap",
+      "name": "Hydraulic Cap",
+      "code": "",
+      "category": "fittings",
+      "description": {
+        "status": 1,
+        "html": "<p>Hydraulic caps for engineering and hydraulic fitting applications. Contact our team to discuss required thread, dimensions, material and finish.</p>"
+      },
+      "images": [
+        {
+          "status": 1,
+          "alt": "Placeholder: Hydraulic Cap 1",
+          "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Hydraulic%20Cap%201"
+        }
+      ],
+      "specifications": [],
+      "features": [],
+      "order": 4,
+      "seo": {
+        "status": 1,
+        "title": "Hydraulic Cap Manufacturer in India | Master Auto Components",
+        "description": "Hydraulic caps for engineering and hydraulic fitting applications. Contact our team to discuss required thread, dimensions, material and finish."
+      }
+    }
+  ]
+}

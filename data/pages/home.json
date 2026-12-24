@@ -1,0 +1,350 @@
+{
+  "status": 1,
+  "path": "/",
+  "label": "Home",
+  "seo": {
+    "status": 1,
+    "title": "Auto Component Manufacturer in Faridabad, India | Master Auto Components",
+    "description": "Master Auto Components manufactures precision-machined, turned and forged components for automotive, hydraulic and general engineering applications. Partner with our team for components developed around your drawings and specifications."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Precision-engineered auto components, made in India.",
+    "eyebrow": "Indian manufacturing • Faridabad, Haryana",
+    "copy": {
+      "status": 1,
+      "html": "<p>Master Auto Components manufactures precision-machined, turned and forged components for automotive, hydraulic and general engineering applications. Partner with our team for components developed around your drawings and specifications.</p>"
+    },
+    "image": {
+      "status": 1,
+      "alt": "Placeholder: Precision-engineered auto components, made in India.",
+      "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=Precision-engineered%20auto%20components%2C%20made%20in%20India."
+    },
+    "buttons": [
+      {
+        "status": 1,
+        "label": "Explore products",
+        "href": "/products"
+      },
+      {
+        "status": 1,
+        "label": "View manufacturing capabilities",
+        "href": "/services"
+      }
+    ],
+    "slides": [
+      {
+        "status": 1,
+        "eyebrow": "Manufacturing capabilities",
+        "title": "Machining and forging expertise.",
+        "copy": {
+          "status": 1,
+          "html": "<p>From CNC and VMC machining to induction hot forging, our manufacturing capabilities support a variety of component requirements.</p>"
+        },
+        "image": {
+          "status": 1,
+          "alt": "Placeholder: Machining and forging expertise.",
+          "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Machining%20and%20forging%20expertise."
+        },
+        "buttons": [
+          {
+            "status": 1,
+            "label": "View manufacturing capabilities",
+            "href": "/services"
+          },
+          {
+            "status": 1,
+            "label": "Discuss your project",
+            "href": "/contact"
+          }
+        ]
+      },
+      {
+        "status": 1,
+        "eyebrow": "Component catalogue",
+        "title": "Find components for your industry.",
+        "copy": {
+          "status": 1,
+          "html": "<p>Explore machined parts, forged components, hydraulic fittings and caps for automotive and general engineering applications.</p>"
+        },
+        "image": {
+          "status": 1,
+          "alt": "Placeholder: Find components for your industry.",
+          "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=Find%20components%20for%20your%20industry."
+        },
+        "buttons": [
+          {
+            "status": 1,
+            "label": "Browse the product range",
+            "href": "/products"
+          },
+          {
+            "status": 1,
+            "label": "Contact us",
+            "href": "/contact"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "product-range",
+      "theme": "products",
+      "eyebrow": "Our product range",
+      "title": "Our auto component range",
+      "copy": {
+        "status": 1,
+        "html": "<p>Explore the precision-engineered component families manufactured at Master Auto Components.</p>"
+      },
+      "items": [
+        {
+          "status": 1,
+          "id": "machined",
+          "title": "Precision machined components",
+          "copy": {
+            "status": 1,
+            "html": "<p>Shafts, rods, pins, joints and turned parts manufactured to customer requirements.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Precision machined components",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Precision%20machined%20components"
+          },
+          "button": {
+            "status": 1,
+            "label": "Explore components",
+            "href": "/products?category=machined"
+          }
+        },
+        {
+          "status": 1,
+          "id": "forging",
+          "title": "Forged components",
+          "copy": {
+            "status": 1,
+            "html": "<p>Hot-forged metal components for demanding industrial applications. Contact us to discuss drawings and material requirements.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Forged components",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Forged%20components"
+          },
+          "button": {
+            "status": 1,
+            "label": "Explore components",
+            "href": "/products?category=forging"
+          }
+        },
+        {
+          "status": 1,
+          "id": "fittings",
+          "title": "Hydraulic fittings and caps",
+          "copy": {
+            "status": 1,
+            "html": "<p>Fittings, nipples, clamps, bushes and caps for hydraulic and mechanical assemblies.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Hydraulic fittings and caps",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Hydraulic%20fittings%20and%20caps"
+          },
+          "button": {
+            "status": 1,
+            "label": "Explore components",
+            "href": "/products?category=fittings"
+          }
+        }
+      ]
+    },
+    {
+      "status": 1,
+      "id": "manufacturing-since-april-2007",
+      "title": "An Indian manufacturing partner since 2007",
+      "copy": {
+        "status": 1,
+        "html": "<p>Established in April 2007 in Faridabad, Haryana, Master Auto Components specialises in precision machining, turning, sheet metal components and induction hot forging. We work with customers to understand technical requirements, select suitable processes and meet agreed specifications.</p><p>Based in the National Capital Region, we focus on practical manufacturing solutions, consistent workmanship and long-term business relationships.</p>"
+      },
+      "image": {
+        "status": 1,
+        "alt": "Placeholder: An Indian manufacturing partner since 2007",
+        "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=An%20Indian%20manufacturing%20partner%20since%202007"
+      },
+      "layout": "split",
+      "buttons": [
+        {
+          "status": 1,
+          "label": "About the company",
+          "href": "/about"
+        }
+      ],
+      "eyebrow": "About our company"
+    },
+    {
+      "status": 1,
+      "id": "manufacturing-capabilities",
+      "title": "Manufacturing capabilities",
+      "copy": {
+        "status": 1,
+        "html": "<p>Our range of machining and forging equipment supports customer-specific engineering requirements.</p>"
+      },
+      "eyebrow": "What we manufacture",
+      "items": [
+        {
+          "status": 1,
+          "title": "CNC & VMC machining",
+          "copy": {
+            "status": 1,
+            "html": "<p>Machining and turning for shafts, rods, bolts and other customer-specified components.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: CNC & VMC machining",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=CNC%20%26%20VMC%20machining"
+          },
+          "button": {
+            "status": 1,
+            "label": "View capabilities",
+            "href": "/services"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Induction hot forging",
+          "copy": {
+            "status": 1,
+            "html": "<p>Forging capabilities supported by a friction screw press, induction heating equipment and automatic bandsaw.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Induction hot forging",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Induction%20hot%20forging"
+          },
+          "button": {
+            "status": 1,
+            "label": "View forging capabilities",
+            "href": "/services"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Hydraulic & turned components",
+          "copy": {
+            "status": 1,
+            "html": "<p>Manufacturing of precision fittings, caps, pins and bushes for mechanical assemblies.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Hydraulic & turned components",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Hydraulic%20%26%20turned%20components"
+          },
+          "button": {
+            "status": 1,
+            "label": "Explore products",
+            "href": "/products"
+          }
+        }
+      ],
+      "tone": "muted"
+    },
+    {
+      "status": 1,
+      "id": "home-industries",
+      "title": "Industries we serve",
+      "items": [
+        {
+          "status": 1,
+          "title": "Automotive & auto components",
+          "copy": {
+            "status": 1,
+            "html": "<p>Shafts, tie rods, piston rods, connecting bolts and other turned parts for automotive assemblies.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Automotive & auto components",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Automotive%20%26%20auto%20components"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Hydraulic engineering",
+          "copy": {
+            "status": 1,
+            "html": "<p>Hydraulic caps and fittings designed around application-specific requirements.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Hydraulic engineering",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Hydraulic%20engineering"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Industrial machinery",
+          "copy": {
+            "status": 1,
+            "html": "<p>Machined and forged components developed for general engineering and machinery assemblies.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Industrial machinery",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Industrial%20machinery"
+          }
+        }
+      ],
+      "eyebrow": "Where our components are used",
+      "tone": "muted",
+      "buttons": [
+        {
+          "status": 1,
+          "label": "View industries",
+          "href": "/industries"
+        }
+      ],
+      "copy": {
+        "status": 1,
+        "html": "<p>Discover component applications across the Indian automotive, hydraulic and general engineering sectors.</p>"
+      }
+    },
+    {
+      "status": 1,
+      "id": "discuss-your-component-requirements",
+      "title": "Discuss your next manufacturing requirement",
+      "copy": {
+        "status": 1,
+        "html": "<p>Share your component drawing, material specification, quantity and delivery requirements with our Faridabad team.</p>"
+      },
+      "tone": "dark",
+      "buttons": [
+        {
+          "status": 1,
+          "label": "Contact us",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "status": 1,
+      "title": "Est. 2007",
+      "label": "Established in India"
+    },
+    {
+      "status": 1,
+      "title": "CNC & VMC",
+      "label": "Precision machining"
+    },
+    {
+      "status": 1,
+      "title": "Hot forging",
+      "label": "Manufacturing capability"
+    },
+    {
+      "status": 1,
+      "title": "Faridabad",
+      "label": "Haryana, India"
+    }
+  ]
+}

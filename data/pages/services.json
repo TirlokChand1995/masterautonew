@@ -1,0 +1,182 @@
+{
+  "status": 1,
+  "path": "/services",
+  "label": "Services",
+  "seo": {
+    "status": 1,
+    "title": "Services | MASTER AUTO COMPONENTS",
+    "description": "From CNC turning and VMC machining to induction hot forging, Master Auto Components supports customer-specific automotive and engineering component requirements in India."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Manufacturing & engineering capabilities",
+    "eyebrow": "Our infrastructure",
+    "copy": {
+      "status": 1,
+      "html": "<p>From CNC turning and VMC machining to induction hot forging, Master Auto Components supports customer-specific automotive and engineering component requirements in India.</p>"
+    },
+    "image": {
+      "status": 1,
+      "alt": "Placeholder: Manufacturing & engineering capabilities",
+      "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=Manufacturing%20%26%20engineering%20capabilities"
+    },
+    "buttons": []
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "production-and-finishing",
+      "title": "Our production processes",
+      "items": [
+        {
+          "status": 1,
+          "title": "CNC, VMC & precision turning",
+          "copy": {
+            "status": 1,
+            "html": "<p>CNC, VMC and Traub machining supports shafts, tie rods, piston rods, connecting bolts and other precision-turned parts.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: CNC, VMC & precision turning",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=CNC%2C%20VMC%20%26%20precision%20turning"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Induction hot forging",
+          "copy": {
+            "status": 1,
+            "html": "<p>The forging setup includes a friction screw press, 100 kW induction machine and automatic bandsaw.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Induction hot forging",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Induction%20hot%20forging"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Press shop & tool room",
+          "copy": {
+            "status": 1,
+            "html": "<p>Power press, lathe, grinding and related equipment support our manufacturing processes.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Press shop & tool room",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Press%20shop%20%26%20tool%20room"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Surface finishing & heat treatment",
+          "copy": {
+            "status": 1,
+            "html": "<p>Powder coating, electroplating, hardening and tempering can be coordinated through associate facilities, subject to project requirements.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Surface finishing & heat treatment",
+            "url": "https://placehold.co/1000x700/23394D/E5EEF5/png?text=Surface%20finishing%20%26%20heat%20treatment"
+          }
+        }
+      ],
+      "copy": {
+        "status": 1,
+        "html": "<p>We combine machining, forging and supporting finishing processes according to the application and customer drawing.</p>"
+      }
+    },
+    {
+      "status": 1,
+      "id": "machinery-inventory",
+      "title": "Plant and machinery",
+      "copy": {
+        "status": 1,
+        "html": "<p>The equipment details below are based on the company profile. Please contact our team to confirm current availability and suitability for your project.</p>"
+      },
+      "tone": "muted",
+      "items": [
+        {
+          "status": 1,
+          "title": "CNC machines",
+          "copy": {
+            "status": 1,
+            "html": "<p>10 units · 500 mm diameter · Ace Micromatics</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "VMC machine",
+          "copy": {
+            "status": 1,
+            "html": "<p>1 unit · 600 mm diameter · Ace Micromatics</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Traub machines",
+          "copy": {
+            "status": 1,
+            "html": "<p>12 A-25 units and 2 A-32 units · PMT</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Tapping machine and tapping adda",
+          "copy": {
+            "status": 1,
+            "html": "<p>1 unit each · A-32 · Faridabad</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Power press",
+          "copy": {
+            "status": 1,
+            "html": "<p>1 unit · 5 ton · Faridabad</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Hydraulic and thread rolling machines",
+          "copy": {
+            "status": 1,
+            "html": "<p>1 unit each · 1 inch · Ludhiana</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Centreless machines",
+          "copy": {
+            "status": 1,
+            "html": "<p>2 units · 100 × 100 mm · Faridabad</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Drill machines and drill addas",
+          "copy": {
+            "status": 1,
+            "html": "<p>6 units each · A-25 · Faridabad</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Lathe machines",
+          "copy": {
+            "status": 1,
+            "html": "<p>3 units · 8 feet · Rajkot</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Milling machine",
+          "copy": {
+            "status": 1,
+            "html": "<p>1 unit · M-2 · Induma</p>"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": 1,
+  "copy": {
+    "status": 1,
+    "html": "<p>Faridabad-based Indian manufacturer of precision-machined, turned and forged components for automotive and general engineering applications.</p>"
+  },
+  "groups": [
+    {
+      "status": 1,
+      "title": "Explore",
+      "useNavigation": true
+    },
+    {
+      "status": 1,
+      "title": "Contact",
+      "copy": {
+        "status": 1,
+        "html": "<p>Plot No. A-240, SGM Nagar, NIT Faridabad, Haryana, India</p>"
+      },
+      "links": [
+        {
+          "status": 1,
+          "label": "+91 70153 92338",
+          "href": "tel:+917015392338"
+        },
+        {
+          "status": 1,
+          "label": "masterautocomponents@gmail.com",
+          "href": "mailto:masterautocomponents@gmail.com"
+        }
+      ]
+    }
+  ],
+  "bottom": {
+    "status": 1,
+    "html": "<p>Master Auto Components</p>"
+  }
+}

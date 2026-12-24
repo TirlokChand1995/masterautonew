@@ -1,0 +1,73 @@
+{
+  "status": 1,
+  "path": "/contact",
+  "label": "Contact Us",
+  "seo": {
+    "status": 1,
+    "title": "Contact Us | MASTER AUTO COMPONENTS",
+    "description": "Share your drawings, material requirements, quantities and delivery expectations. Our team can discuss manufacturing feasibility and quotations."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Let us discuss your component requirements",
+    "eyebrow": "Contact our Faridabad office",
+    "copy": {
+      "status": 1,
+      "html": "<p>Share your drawings, material requirements, quantities and delivery expectations. Our team can discuss manufacturing feasibility and quotations.</p>"
+    },
+    "image": null,
+    "buttons": [
+      {
+        "status": 1,
+        "label": "Call the office",
+        "href": "tel:+917015392338"
+      },
+      {
+        "status": 1,
+        "label": "Email the office",
+        "href": "mailto:masterautocomponents@gmail.com"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "office-and-plant",
+      "title": "Office and manufacturing enquiries",
+      "items": [
+        {
+          "status": 1,
+          "title": "Address",
+          "copy": {
+            "status": 1,
+            "html": "<p>Plot No. A-240, SGM Nagar, NIT Faridabad, Haryana, India</p>"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Telephone",
+          "image": null,
+          "button": {
+            "status": 1,
+            "label": "+91 70153 92338",
+            "href": "tel:+917015392338"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Email",
+          "image": null,
+          "button": {
+            "status": 1,
+            "label": "masterautocomponents@gmail.com",
+            "href": "mailto:masterautocomponents@gmail.com"
+          }
+        }
+      ],
+      "copy": {
+        "status": 1,
+        "html": "<p>Contact Master Auto Components in Faridabad, Haryana, India.</p>"
+      }
+    }
+  ]
+}

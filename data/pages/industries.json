@@ -1,0 +1,87 @@
+{
+  "status": 1,
+  "path": "/industries",
+  "label": "Industries",
+  "seo": {
+    "status": 1,
+    "title": "Industries | MASTER AUTO COMPONENTS",
+    "description": "Our manufacturing capabilities support automotive components, hydraulic fittings and general engineering applications."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Component solutions for Indian industries",
+    "eyebrow": "Industries we serve",
+    "copy": {
+      "status": 1,
+      "html": "<p>Our manufacturing capabilities support automotive components, hydraulic fittings and general engineering applications.</p>"
+    },
+    "image": {
+      "status": 1,
+      "alt": "Placeholder: Component solutions for Indian industries",
+      "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=Component%20solutions%20for%20Indian%20industries"
+    },
+    "buttons": []
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "component-applications",
+      "title": "Industry applications",
+      "items": [
+        {
+          "status": 1,
+          "title": "Automotive components",
+          "copy": {
+            "status": 1,
+            "html": "<p>Precision-turned shafts, tie rods, piston rods, connecting bolts and related components for automotive assemblies.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Automotive components",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Automotive%20components"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Hydraulic engineering",
+          "copy": {
+            "status": 1,
+            "html": "<p>Caps, fittings and other components for hydraulic and mechanical applications.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Hydraulic engineering",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Hydraulic%20engineering"
+          }
+        },
+        {
+          "status": 1,
+          "title": "Industrial machinery",
+          "copy": {
+            "status": 1,
+            "html": "<p>Precision machined components of various configurations for general engineering requirements.</p>"
+          },
+          "image": {
+            "status": 1,
+            "alt": "Placeholder: Industrial machinery",
+            "url": "https://placehold.co/800x600/23394D/E5EEF5/png?text=Industrial%20machinery"
+          }
+        }
+      ],
+      "copy": {
+        "status": 1,
+        "html": "<p>Explore the main application areas for our precision-machined and forged components.</p>"
+      }
+    },
+    {
+      "status": 1,
+      "id": "customers-listed-in-the-company-profile",
+      "title": "Customers listed in the company profile",
+      "copy": {
+        "status": 1,
+        "html": "<ul><li>Remsons Industries Ltd.</li><li>Mangla Udyog Pvt. Ltd.</li><li>Imperial Auto Ltd.</li><li>SGS Weather &amp; Environment</li></ul>"
+      },
+      "tone": "muted"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "status": 1,
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "status": 1,
+    "label": "About Us",
+    "href": "/about"
+  },
+  {
+    "status": 1,
+    "label": "Products",
+    "href": "/products"
+  },
+  {
+    "status": 1,
+    "label": "Services",
+    "href": "/services"
+  },
+  {
+    "status": 1,
+    "label": "Industries",
+    "href": "/industries"
+  },
+  {
+    "status": 1,
+    "label": "Quality",
+    "href": "/quality"
+  },
+  {
+    "status": 1,
+    "label": "Contact Us",
+    "href": "/contact"
+  }
+]

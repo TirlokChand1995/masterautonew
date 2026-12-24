@@ -1,0 +1,37 @@
+{
+  "status": 1,
+  "path": "/products",
+  "label": "Products",
+  "seo": {
+    "status": 1,
+    "title": "Products | MASTER AUTO COMPONENTS",
+    "description": "Explore Indian-manufactured precision-machined, turned, forged and hydraulic components from Master Auto Components."
+  },
+  "hero": {
+    "status": 1,
+    "title": "Precision auto components & engineering parts",
+    "eyebrow": "Product catalogue",
+    "copy": {
+      "status": 1,
+      "html": "<p>Explore Indian-manufactured precision-machined, turned, forged and hydraulic components from Master Auto Components.</p>"
+    },
+    "image": {
+      "status": 1,
+      "alt": "Placeholder: Precision auto components & engineering parts",
+      "url": "https://placehold.co/1440x780/23394D/E5EEF5/png?text=Precision%20auto%20components%20%26%20engineering%20parts"
+    },
+    "buttons": []
+  },
+  "sections": [
+    {
+      "status": 1,
+      "id": "find-a-component",
+      "title": "Explore our component range",
+      "copy": {
+        "status": 1,
+        "html": "<p>Search for a component or filter by product category. Contact our team for drawings, material specifications and quotations.</p>"
+      },
+      "layout": "catalog"
+    }
+  ]
+}

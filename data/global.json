@@ -1,0 +1,46 @@
+{
+  "brand": "MASTER AUTO COMPONENTS",
+  "siteUrl": "",
+  "logo": {
+    "status": 1,
+    "folder": "logo",
+    "file": "master-auto.webp",
+    "alt": ""
+  },
+  "fallbackImage": {
+    "status": 0
+  },
+  "header": {
+    "status": 1,
+    "action": {
+      "status": 1,
+      "label": "Contact us",
+      "href": "/contact"
+    }
+  },
+  "breadcrumbs": {
+    "status": 1,
+    "home": {
+      "status": 1,
+      "label": "Home",
+      "href": "/"
+    }
+  },
+  "labels": {
+    "menu": "Menu",
+    "closeMenu": "Close",
+    "navigation": "Main navigation",
+    "breadcrumbs": "Breadcrumbs",
+    "skip": "Skip to content",
+    "loading": "Loading…"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "button": {
+      "status": 1,
+      "label": "Go to home",
+      "href": "/"
+    }
+  },
+  "tagline": "Precision engineering since 2007"
+}

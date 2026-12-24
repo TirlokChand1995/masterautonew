@@ -1,0 +1,68 @@
+{
+  "status": 1,
+  "path": "/products",
+  "pageSize": 6,
+  "categories": [
+    {
+      "status": 1,
+      "id": "machined",
+      "label": "Precision machined"
+    },
+    {
+      "status": 1,
+      "id": "forging",
+      "label": "Forged components"
+    },
+    {
+      "status": 1,
+      "id": "fittings",
+      "label": "Fittings and caps"
+    }
+  ],
+  "collections": [
+    {
+      "status": 1,
+      "file": "machined.json"
+    },
+    {
+      "status": 1,
+      "file": "forging.json"
+    },
+    {
+      "status": 1,
+      "file": "fittings.json"
+    }
+  ],
+  "labels": {
+    "search": "Search products",
+    "placeholder": "Enter a name or product code",
+    "category": "Category",
+    "all": "All categories",
+    "results": "{count} products",
+    "empty": "No products match your search.",
+    "view": {
+      "status": 1,
+      "label": "View product"
+    },
+    "more": {
+      "status": 1,
+      "label": "Load more products"
+    },
+    "back": {
+      "status": 1,
+      "label": "Products"
+    },
+    "code": "Product code",
+    "specifications": "Specifications",
+    "features": "Features",
+    "related": {
+      "status": 1,
+      "label": "Related products"
+    },
+    "enquire": {
+      "status": 1,
+      "label": "Contact us",
+      "href": "/contact"
+    }
+  }
+}
