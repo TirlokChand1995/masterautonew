@@ -13,18 +13,18 @@ A React and Vite website built from the 42-page Master Auto Components company p
 
 ## Where to edit content
 
-| File or directory | What to edit |
-| --- | --- |
-| `data/global.json` | Brand, logo, header action, fallback image, breadcrumbs and common labels |
-| `data/navigation.json` | Shared menu links and their order |
-| `data/footer.json` | Shared contact details, groups and links |
-| `data/pages/` | Page routes, metadata, heroes, text and sections |
-| `data/products/index.json` | Categories, collection filenames, listing controls and page size |
-| `data/products/collections/` | Product entries |
-| `public/assets/images/` | Image files organised by use |
-| `src/components.jsx` | Shared header, footer, hero, breadcrumb, button, image and section components |
-| `src/Catalog.jsx` | Catalogue listing and detail pages |
-| `src/index.css` | Shared visual styles and responsive layouts |
+| File or directory            | What to edit                                                                  |
+| ---------------------------- | ----------------------------------------------------------------------------- |
+| `data/global.json`           | Brand, logo, header action, fallback image, breadcrumbs and common labels     |
+| `data/navigation.json`       | Shared menu links and their order                                             |
+| `data/footer.json`           | Shared contact details, groups and links                                      |
+| `data/pages/`                | Page routes, metadata, heroes, text and sections                              |
+| `data/products/index.json`   | Categories, collection filenames, listing controls and page size              |
+| `data/products/collections/` | Product entries                                                               |
+| `public/assets/images/`      | Image files organised by use                                                  |
+| `src/components.jsx`         | Shared header, footer, hero, breadcrumb, button, image and section components |
+| `src/Catalog.jsx`            | Catalogue listing and detail pages                                            |
+| `src/index.css`              | Shared visual styles and responsive layouts                                   |
 
 Every page uses the same header and footer components. Use the JSON files for routine changes. Rebuild and redeploy after editing JSON or adding media.
 
@@ -58,7 +58,6 @@ Product codes and part-specific measurements are blank where the presentation di
 5. Run `deploy.bat` on Windows. It checks tools and Firebase access, installs locked dependencies, builds, and deploys Hosting. On other systems, run `npm ci`, `npm run build`, then `firebase deploy --only hosting --project default`.
 
 `firebase.json` sets the published directory to `dist`, serves generated metadata for known pretty URLs and rewrites remaining paths to the React application. The sitemap, robots file and route metadata are generated on each build. `firebase.json` supplies the authoritative Hosting ignore rules.
-
 
 ## Replace the dummy image links
 
